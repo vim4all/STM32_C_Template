@@ -4,6 +4,7 @@
 
 **A minimal bare-metal C project for the STM32G431: CubeMX + CMake + OpenOCD, ready to build, flash and debug**
 
+[![Guide](https://img.shields.io/badge/guide-step_by_step-0D9488)](https://vim4all.github.io/posts/STM32-C-Template/)
 ![STM32G431](https://img.shields.io/badge/STM32-G431RB-03234B?logo=stmicroelectronics&logoColor=white)
 ![C](https://img.shields.io/badge/C-HAL-A8B9CC?logo=c&logoColor=white)
 ![STM32CubeMX](https://img.shields.io/badge/STM32CubeMX-.ioc-03234B)
@@ -22,6 +23,8 @@
 > **What it does.** The example blinks two LEDs and prints to a serial console. That's enough to prove that the clock, GPIO, UART, flashing and debugging all work, and small enough to delete when you start your own project.
 >
 > **Where it runs.** On a Linux host directly, or in the included dev container on Linux and Windows. It's the STM32 counterpart of [ESP32_C_Template](https://github.com/vim4all/ESP32_C_Template).
+>
+> **Step-by-step guide:** [STM32 project template in C: CubeMX, CMake and OpenOCD, on Linux and Windows](https://vim4all.github.io/posts/STM32-C-Template/).
 
 ## ✨ What's inside
 
@@ -59,6 +62,8 @@ flowchart LR
 ```
 
 ## 🚀 Quick start
+
+Click **Use this template** on GitHub to get a copy with its own history, or clone it:
 
 ```bash
 git clone https://github.com/vim4all/STM32_C_Template.git my_project
