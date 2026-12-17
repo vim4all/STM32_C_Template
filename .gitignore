@@ -1,0 +1,16 @@
+# Build output
+/build
+/swo.log
+
+# IDE / editor (the shared VS Code configs are committed)
+/.vscode/*
+!/.vscode/tasks.json
+!/.vscode/launch.json
+!/.vscode/extensions.json
+/.idea
+/.cache
+compile_commands.json
+
+# CubeMX leftovers
+*_save
+/.settings

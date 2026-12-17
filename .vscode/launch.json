@@ -1,0 +1,30 @@
+{
+    // F5: build Debug, flash it through OpenOCD + ST-Link, stop at main().
+    // gdb/openocd paths come from the dev container settings
+    // (cortex-debug.gdbPath = gdb-multiarch).
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug (OpenOCD, ST-Link)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/${env:BUILD_DIR_PREFIX}Debug/STM32_C_Template.elf",
+            "configFiles": ["interface/stlink.cfg", "target/stm32g4x.cfg"],
+            "preLaunchTask": "Build Debug + USB access",
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "none"
+        },
+        {
+            "name": "Attach (OpenOCD, ST-Link)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/${env:BUILD_DIR_PREFIX}Debug/STM32_C_Template.elf",
+            "configFiles": ["interface/stlink.cfg", "target/stm32g4x.cfg"],
+            "preLaunchTask": "USB access"
+        }
+    ]
+}
